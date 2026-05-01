@@ -17,6 +17,12 @@
       "email": "any@gmail.com",
       "password": "abcd",
       "id": "DPIDapkOm0k"
+    },
+    {
+      "name": "xyz",
+      "email": "zyx@gmail.com",
+      "password": "12345",
+      "id": "LzAdpUqCrsU"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
