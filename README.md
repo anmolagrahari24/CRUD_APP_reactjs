@@ -1,16 +1,131 @@
-# React + Vite
+# CRUD App ReactJS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **CRUD (Create, Read, Update, Delete) application** built using React.js and a backend server. This project allows users to create, view, update, and delete data through a simple and responsive interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Create new records
+* Read and display records
+* Update existing records
+* Delete records
+* REST API integration
+* React.js frontend
+* Backend server
+* Responsive user interface
+* Clean and simple design
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
 
-## Expanding the ESLint configuration
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+
+* Node.js
+* Express.js
+* REST API
+
+### Tools
+
+* Git
+* GitHub
+* Vercel
+
+## 📂 Project Structure
+
+```text
+CRUD_APP_reactjs/
+│
+├── public/
+│
+├── server/
+│
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 🌐 Live Demo
+
+https://crud-app-reactjs.vercel.app/
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/anmolagrahari24/CRUD_APP_reactjs.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd CRUD_APP_reactjs
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the application
+
+```bash
+npm run dev
+```
+
+The application will run on:
+
+```text
+http://localhost:5173
+```
+
+## 🔄 CRUD Operations
+
+### Create
+
+Add new data through the application form.
+
+### Read
+
+Fetch and display existing data.
+
+### Update
+
+Edit and update existing records.
+
+### Delete
+
+Remove records from the application.
+
+## 🎯 Project Purpose
+
+This project was created to practice **React.js, REST API integration, CRUD operations, backend development, state management, and full-stack web application development**.
+
+## 👨‍💻 Author
+
+**Anmol Agrahari**
+
+Aspiring MERN Stack Developer
+
+GitHub: https://github.com/anmolagrahari24
+
+LinkedIn: https://www.linkedin.com/in/anmol-agrahari-8542132a2
+
+## ⭐ Support
+
+If you like this project, please give it a ⭐ on GitHub.
+
